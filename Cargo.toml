@@ -1,0 +1,14 @@
+[package]
+name = "cocl-chaos-harness"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Zero-dependency deterministic chaos simulation harness for multi-agent Rust runtimes"
+repository = "https://github.com/doublehS2/cocl-chaos-harness"
+readme = "README.md"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = "thin"
